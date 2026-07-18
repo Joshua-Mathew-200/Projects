@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+
+  <span class="page-title">Student Registration Form</span>
+
+  <div class="form-card">
+    <form action="#" method="post">
+
+      <div class="form-row">
+        <span class="label">Name</span>
+        <div class="field">
+          <input type="text" name="name" placeholder="Enter full name" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <span class="label">Email</span>
+        <div class="field">
+          <input type="email" name="email" placeholder="Enter email address" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <span class="label">Gender</span>
+        <div class="field radio-group">
+          <span class="option"><input type="radio" name="gender" value="Male"> Male</span>
+          <span class="option"><input type="radio" name="gender" value="Female"> Female</span>
+          <span class="option"><input type="radio" name="gender" value="Other"> Other</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <span class="label">Branch</span>
+        <div class="field">
+          <select name="branch" required>
+            <option value="">-- Select Branch --</option>
+            <option>Computer Science</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+            <option>Electrical</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="submit-btn">Register</button>
+      </div>
+
+    </form>
+  </div>
+
+  <span class="table-title">Sample Registered Students</span>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Gender</th>
+        <th>Branch</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ananya Rao</td>
+        <td>ananya.rao@example.com</td>
+        <td>Female</td>
+        <td>Computer Science</td>
+      </tr>
+      <tr>
+        <td>Rahul Menon</td>
+        <td>rahul.menon@example.com</td>
+        <td>Male</td>
+        <td>Electronics</td>
+      </tr>
+      <tr>
+        <td>Sana Khan</td>
+        <td>sana.khan@example.com</td>
+        <td>Female</td>
+        <td>Mechanical</td>
+      </tr>
+      <tr>
+        <td>Vivek Nair</td>
+        <td>vivek.nair@example.com</td>
+        <td>Male</td>
+        <td>Civil</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+</body>
+</html>
